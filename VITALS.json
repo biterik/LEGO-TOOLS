@@ -7,22 +7,22 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-26T10:08:43Z",
-  "date": "2026-12-26",
+  "collected_at": "2026-12-27T10:23:49Z",
+  "date": "2026-12-27",
   "derived": {
-    "clones_last_30d": 203,
-    "clones_last_7d": 26,
+    "clones_last_30d": 198,
+    "clones_last_7d": 28,
     "downloads_gained_30d": 0,
     "downloads_total": 0,
     "funnel_30d": {
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 135,
+      "unique_cloners": 132,
       "unique_visitors": 1
     },
-    "history_days": 185,
+    "history_days": 186,
     "per_30d": {
-      "clones": 177.2,
+      "clones": 177.1,
       "downloads_gained": 0.0,
       "stars_gained": 0.0,
       "unique_cloners": 120.2,
@@ -40,35 +40,35 @@
     "stars_gained_7d": 0,
     "stars_now": 0,
     "totals": {
-      "clones": 1093,
+      "clones": 1098,
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 741,
+      "unique_cloners": 745,
       "unique_visitors": 10,
       "views": 12
     },
-    "tracking_days": 185,
+    "tracking_days": 186,
     "tracking_since": "2026-06-25",
     "views_last_30d": 1,
     "views_last_7d": 0,
     "views_prev_7d": 1,
     "windows": {
       "30d": {
-        "clones": 203,
+        "clones": 198,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 1,
         "views": 1
       },
       "365d": {
-        "clones": 1093,
+        "clones": 1098,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 10,
         "views": 12
       },
       "90d": {
-        "clones": 775,
+        "clones": 759,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 6,
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 0,
-    "pushed_at": "2026-12-25T10:41:08Z",
-    "size_kb": 3482
+    "pushed_at": "2026-12-26T10:08:47Z",
+    "size_kb": 3483
   },
   "popularity": {
     "forks": 0,
@@ -97,10 +97,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-12-12": {
-        "count": 15,
-        "uniques": 9
-      },
       "2026-12-13": {
         "count": 1,
         "uniques": 1
@@ -152,6 +148,10 @@
       "2026-12-25": {
         "count": 3,
         "uniques": 2
+      },
+      "2026-12-26": {
+        "count": 5,
+        "uniques": 4
       }
     },
     "paths": [
@@ -169,10 +169,6 @@
       }
     ],
     "views": {
-      "2026-12-12": {
-        "count": 0,
-        "uniques": 0
-      },
       "2026-12-13": {
         "count": 0,
         "uniques": 0
@@ -222,6 +218,10 @@
         "uniques": 0
       },
       "2026-12-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-26": {
         "count": 0,
         "uniques": 0
       }
