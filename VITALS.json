@@ -7,25 +7,25 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-30T10:50:53Z",
-  "date": "2026-12-30",
+  "collected_at": "2026-12-31T11:06:21Z",
+  "date": "2026-12-31",
   "derived": {
-    "clones_last_30d": 212,
-    "clones_last_7d": 54,
+    "clones_last_30d": 221,
+    "clones_last_7d": 51,
     "downloads_gained_30d": 0,
     "downloads_total": 0,
     "funnel_30d": {
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 138,
+      "unique_cloners": 144,
       "unique_visitors": 1
     },
-    "history_days": 189,
+    "history_days": 190,
     "per_30d": {
-      "clones": 179.5,
+      "clones": 180.2,
       "downloads_gained": 0.0,
       "stars_gained": 0.0,
-      "unique_cloners": 121.3,
+      "unique_cloners": 121.7,
       "unique_visitors": 1.6,
       "views": 1.9
     },
@@ -40,35 +40,35 @@
     "stars_gained_7d": 0,
     "stars_now": 0,
     "totals": {
-      "clones": 1131,
+      "clones": 1141,
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 764,
+      "unique_cloners": 771,
       "unique_visitors": 10,
       "views": 12
     },
-    "tracking_days": 189,
+    "tracking_days": 190,
     "tracking_since": "2026-06-25",
     "views_last_30d": 1,
     "views_last_7d": 0,
     "views_prev_7d": 0,
     "windows": {
       "30d": {
-        "clones": 212,
+        "clones": 221,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 1,
         "views": 1
       },
       "365d": {
-        "clones": 1131,
+        "clones": 1141,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 10,
         "views": 12
       },
       "90d": {
-        "clones": 776,
+        "clones": 767,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 6,
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 0,
-    "pushed_at": "2026-12-29T11:09:44Z",
-    "size_kb": 3487
+    "pushed_at": "2026-12-30T10:50:56Z",
+    "size_kb": 3488
   },
   "popularity": {
     "forks": 0,
@@ -97,10 +97,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-12-16": {
-        "count": 1,
-        "uniques": 1
-      },
       "2026-12-17": {
         "count": 29,
         "uniques": 18
@@ -152,27 +148,15 @@
       "2026-12-29": {
         "count": 17,
         "uniques": 8
+      },
+      "2026-12-30": {
+        "count": 10,
+        "uniques": 7
       }
     },
-    "paths": [
-      {
-        "count": 1,
-        "path": "/biterik/LEGO-TOOLS",
-        "uniques": 1
-      }
-    ],
-    "referrers": [
-      {
-        "count": 1,
-        "referrer": "github.com",
-        "uniques": 1
-      }
-    ],
+    "paths": [],
+    "referrers": [],
     "views": {
-      "2026-12-16": {
-        "count": 1,
-        "uniques": 1
-      },
       "2026-12-17": {
         "count": 0,
         "uniques": 0
@@ -222,6 +206,10 @@
         "uniques": 0
       },
       "2026-12-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-30": {
         "count": 0,
         "uniques": 0
       }
